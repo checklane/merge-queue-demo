@@ -1,2 +1,2 @@
-greet() { echo "Hello, $1!"; }
+hello() { echo "Hello, $1!"; }
 farewell() { echo "Goodbye, $1!"; }
