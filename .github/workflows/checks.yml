@@ -1,0 +1,12 @@
+name: Checks
+on:
+  merge_group:
+  push:
+    branches: ['checklane-queue/**']
+jobs:
+  test:
+    runs-on: checklane-2vcpu
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test
+        run: sleep 30 && sh test.sh
