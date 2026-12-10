@@ -1,1 +1,1 @@
-[ "$(greet World)" = "Hello, World!" ]
+[ "$(hello World)" = "Hello, World!" ]
